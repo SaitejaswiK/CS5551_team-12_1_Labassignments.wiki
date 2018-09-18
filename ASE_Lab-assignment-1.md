@@ -137,3 +137,5 @@ The $http service is a core AngularJS service that facilitates communication wit
 
 ![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/ASE_Lab1/Documentation/Documentation/Library%20system.PNG)
 
+[Video Link](https://youtu.be/KpNkGw832jw)
+
