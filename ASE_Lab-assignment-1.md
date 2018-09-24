@@ -79,7 +79,9 @@ On clicking Login/Register button the user is redirected to Login page.
 
 * Along with this About and contact pages are added which redirects to the respective Github pages.
 
-![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/ASE_Lab1/Documentation/Documentation/Screen%20Shot%202018-09-17%20at%208.40.19%20PM.png)
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Screen%20Shot%202018-09-24%20at%2012.04.40%20PM.png)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Screen%20Shot%202018-09-24%20at%2012.05.00%20PM.png)
 
 **The respective code snippets are as follows:**
 
@@ -138,4 +140,3 @@ The $http service is a core AngularJS service that facilitates communication wit
 ![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/ASE_Lab1/Documentation/Documentation/Library%20system.PNG)
 
 [Video Link](https://youtu.be/KpNkGw832jw)
-
