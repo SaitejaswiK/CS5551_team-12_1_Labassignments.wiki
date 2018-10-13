@@ -7,6 +7,15 @@
 
 ***
 
+Student Name: Sai Tejaswi Koppuravuri
+
+Class Id: 30
+
+Partner Name: Lakshmana Kumar Mettu
+
+Class ID:35
+
+
 ## Android Application:
 
 This application is regarding the sentiment analysis of a given text. The text can be given using Google voice input.
@@ -32,6 +41,10 @@ The data stored is as in screenshots:
 ![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/IMG-20181012-WA0014.jpg)
 
 * Finally the user can logout which redirects to the main login page.
+
+_Android Video has been shot in another mobile as the google voice search will not work when the screen recorder is on!!_
+
+[Android Video](https://drive.google.com/open?id=1suhLu62-mvvcP6Lscc68sVQgZZ2_06sB)
 
 ## Ionic Application:
 
@@ -60,4 +73,3 @@ This application is regarding the reviews of product. The user can scan the barc
 ![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part2_ionic/Screenshot_2018-10-12-17-07-19-514_io.ionic.devapp.png)
 
 [Ionic Video](https://drive.google.com/file/d/1nXEFe_yCaAiS3tXChazW-v8-jgIUjy2_/view?usp=sharing)
-
