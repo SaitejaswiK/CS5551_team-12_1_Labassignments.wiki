@@ -11,11 +11,19 @@
 
 This application is regarding the sentiment analysis of a given text. The text can be given using Google voice input.
 
- Initially, the user has to login into the application and if the user is the new user, they can register. This information is stored in the firebase account which is a cloud storage.
+ * Initially, the user has to login into the application and if the user is the new user, they can register. This information is stored in the firebase account which is a cloud storage.
 
-If the user is successfully logged in, they are redirected to the home page where he can give an input, which displays the sentiment of the particular word!!!
+The data stored is as in screenshots:
 
-Finally the user can logout which redirects to the main login page.
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/android%20project.PNG)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/firebase%20database.PNG)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/firebase-2.PNG)
+
+* If the user is successfully logged in, they are redirected to the home page where he can give an input, which displays the sentiment of the particular word!!!
+
+* Finally the user can logout which redirects to the main login page.
 
 ## Ionic Application:
 
@@ -42,4 +50,6 @@ This application is regarding the reviews of product. The user can scan the barc
 * Sentiment analysis on review is shown using uClassify API by passing the review as input.
 
 ![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part2_ionic/Screenshot_2018-10-12-17-07-19-514_io.ionic.devapp.png)
+
+[Ionic Video](https://drive.google.com/file/d/1nXEFe_yCaAiS3tXChazW-v8-jgIUjy2_/view?usp=sharing)
 
