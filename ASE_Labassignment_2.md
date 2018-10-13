@@ -23,6 +23,14 @@ The data stored is as in screenshots:
 
 * If the user is successfully logged in, they are redirected to the home page where he can give an input, which displays the sentiment of the particular word!!!
 
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/IMG-20181012-WA0015.jpg)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/IMG-20181012-WA0012.jpg)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/IMG-20181012-WA0013.jpg)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_2/Documentation/Part1_ionic/IMG-20181012-WA0014.jpg)
+
 * Finally the user can logout which redirects to the main login page.
 
 ## Ionic Application:
