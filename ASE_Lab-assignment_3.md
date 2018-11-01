@@ -62,3 +62,8 @@ Here the requirement is to use any node modules that is relevant to the project 
 Home page itself includes the built google chart - here a pie chart as shown below
 
 ![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.20.49%20PM.png)
+
+
+Finally the project is deployed on Heroku platform. The project can be accessed using the following link.
+
+[https://eerie-vampire-60112.herokuapp.com](https://eerie-vampire-60112.herokuapp.com)
