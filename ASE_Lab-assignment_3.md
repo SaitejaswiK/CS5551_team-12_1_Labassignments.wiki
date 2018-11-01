@@ -22,9 +22,30 @@ _Lakshmana Kumar Mettu - 35_
 
 Create a login page for the existing user. When user login details are entered into html page and on click submit, app.get() is used to connect to mongodb using connect. Then the credentials are validated with those present in the collection of mongo db. On successful validation user is directed to home page.
 
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.20.13%20PM.png)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.20.36%20PM.png)
+
+
 For a new user, a register page is created. The details of the new user are stored into mongo db collection using the app.post() where connection to Db is made and InsertOne() is used to add the details.
 
-Once the user is registered, he is redirected to login page. Now login with the previously created user as shown below.
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.21.02%20PM.png)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.21.38%20PM.png)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.21.51%20PM.png)
+
+Once the user is registered, he is redirected to login page. Now login with the previously created user.
+
+Update the information:
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.22.24%20PM.png)
+
+Deletion of information:
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.22.38%20PM.png)
+
 
 In order to install mongo db dependency, go to project directory and give the below command
 
@@ -32,8 +53,12 @@ npm install mongodb --save
 
 We are using mongo db to store, retrieve the user data. user credentials are stored in the mlab doc as shown below
 
-Along with this the users are given an option of update and delete even.
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.22.56%20PM.png)
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.23.15%20PM.png)
 
 Here the requirement is to use any node modules that is relevant to the project work. So we are using google-charts node modules. Users can also use any of the other node modules for charts available at https://www.npmjs.com/package/
 
 Home page itself includes the built google chart - here a pie chart as shown below
+
+![](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/Screen%20Shot%202018-10-31%20at%2011.20.49%20PM.png)
