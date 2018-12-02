@@ -67,3 +67,5 @@ Home page itself includes the built google chart - here a pie chart as shown bel
 Finally the project is deployed on Heroku platform. The project can be accessed using the following link.
 
 [https://eerie-vampire-60112.herokuapp.com](https://eerie-vampire-60112.herokuapp.com)
+
+[video URL](https://github.com/SaitejaswiK/CS5551_team-12_1_Labassignments/blob/master/Lab_assignment_3/Documentation/20181031_111557070.mp4)
