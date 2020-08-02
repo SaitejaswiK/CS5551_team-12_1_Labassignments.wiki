@@ -2,7 +2,7 @@
 
 **Student Id: 16272901**
 
-**Student Name: Koppuravuri Sai Tejaswi**
+**Student Name: K Sai Tejaswi**
 
 **Class Id: 35**
 
