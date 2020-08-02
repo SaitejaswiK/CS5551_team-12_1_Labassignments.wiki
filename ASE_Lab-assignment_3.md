@@ -14,7 +14,7 @@
 
 **Submitted by:**
 
-_Sai Tejaswi Koppuravuri - 30_
+_Sai Tejaswi K - 30_
 
 _Lakshmana Kumar Mettu - 35_
 
